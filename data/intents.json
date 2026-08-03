@@ -1,0 +1,104 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hi", "hello", "hey", "good morning", "good evening", "greetings", "is anyone there?"],
+      "responses": ["Hello! Welcome to Smart Retail. How can I help you today?", "Hi there! How may I assist you with your shopping experience today?"]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "see you later", "goodbye", "have a nice day", "thanks bye", "exit"],
+      "responses": ["Thank you for visiting Smart Retail! Have a wonderful day!", "Goodbye! Feel free to reach out if you need further assistance."]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["thanks", "thank you", "that's helpful", "awesome thanks", "much appreciated"],
+      "responses": ["You're very welcome! Let me know if you need anything else.", "Happy to help! Enjoy your shopping."]
+    },
+    {
+      "tag": "store_hours",
+      "patterns": ["what are your store hours?", "when do you open?", "closing time", "operating hours", "is store open today?"],
+      "responses": ["Our retail stores are open Monday through Saturday from 9:00 AM to 9:00 PM, and Sundays from 10:00 AM to 6:00 PM."]
+    },
+    {
+      "tag": "store_location",
+      "patterns": ["where are you located?", "store address", "find a store near me", "where is your store?"],
+      "responses": ["You can find our flagship stores in major city centers, or use our store locator on our website to find your nearest location."]
+    },
+    {
+      "tag": "return_policy",
+      "patterns": ["what is your return policy?", "how do I return an item?", "can I get a refund?", "return window", "exchange policy"],
+      "responses": ["We offer a 30-day hassle-free return policy for unused items in original packaging with receipt. Refunds are credited back to your original payment method within 5-7 business days."]
+    },
+    {
+      "tag": "order_status",
+      "patterns": ["track my order", "where is my package?", "check order status", "order tracking", "delivery update"],
+      "responses": ["You can track your order by providing your Order ID on our tracking page or logging into your customer dashboard under 'My Orders'."]
+    },
+    {
+      "tag": "payment_methods",
+      "patterns": ["what payment methods do you accept?", "can I pay with credit card?", "do you take Apple Pay?", "payment options", "cash on delivery"],
+      "responses": ["We accept Visa, Mastercard, American Express, PayPal, Apple Pay, Google Pay, and Cash on Delivery for eligible regions."]
+    },
+    {
+      "tag": "shipping_info",
+      "patterns": ["how much is shipping?", "free shipping", "delivery time", "international shipping", "express shipping"],
+      "responses": ["Standard shipping takes 3-5 business days. Free shipping is available on all orders over $50! Express 1-day shipping is also available at checkout."]
+    },
+    {
+      "tag": "discounts_promotions",
+      "patterns": ["do you have any coupons?", "discounts available", "promo codes", "current sales", "special offers"],
+      "responses": ["Check out our 'Offers' page for current seasonal discounts! New subscribers also get 10% off their first order with promo code WELCOME10."]
+    },
+    {
+      "tag": "product_warranty",
+      "patterns": ["does this product have warranty?", "guarantee details", "repair coverage", "warranty period"],
+      "responses": ["All electronic products include a 1-year limited standard manufacturer warranty. Extended warranty options are available at checkout."]
+    },
+    {
+      "tag": "customer_support",
+      "patterns": ["speak to a human", "customer service contact", "call support", "agent help", "phone number"],
+      "responses": ["You can contact our 24/7 customer care team at 1-800-SMART-RETAIL or email support@smartretail.ai."]
+    },
+    {
+      "tag": "size_guide",
+      "patterns": ["how do I choose my size?", "clothing size chart", "shoe sizing", "fit guide"],
+      "responses": ["Our detailed size chart is available on every product detail page right next to the size selection dropdown."]
+    },
+    {
+      "tag": "gift_cards",
+      "patterns": ["do you sell gift cards?", "buy gift card", "check gift card balance", "redeem promo voucher"],
+      "responses": ["Yes! Digital gift cards ranging from $10 to $500 can be purchased online and sent via email instantly."]
+    },
+    {
+      "tag": "price_match",
+      "patterns": ["do you price match?", "lower price guarantee", "match competitor price"],
+      "responses": ["We offer a Price Match Guarantee! If you find an identical item cheaper at an authorized retailer, we will match the price."]
+    },
+    {
+      "tag": "membership_rewards",
+      "patterns": ["loyalty program", "rewards program", "earn points", "vip membership"],
+      "responses": ["Join Smart VIP for free! Earn 1 point for every $1 spent and redeem points for exclusive discounts and free gifts."]
+    },
+    {
+      "tag": "out_of_stock",
+      "patterns": ["when will this item be back in stock?", "restock notification", "item unavailable"],
+      "responses": ["Click 'Notify Me' on the product page to receive an instant email notification as soon as the item is restocked."]
+    },
+    {
+      "tag": "account_issues",
+      "patterns": ["forgot my password", "reset password", "cannot log in", "update account details"],
+      "responses": ["You can reset your password by clicking 'Forgot Password' on the login page. An email link will be sent to your registered address."]
+    },
+    {
+      "tag": "feedback_complaints",
+      "patterns": ["leave feedback", "file a complaint", "report issue", "give review"],
+      "responses": ["We value your feedback! Please submit your feedback via our contact form or leave a product review directly on the item page."]
+    },
+    {
+      "tag": "face_recognition_privacy",
+      "patterns": ["how do you use my face data?", "facial recognition privacy", "is my photo saved?", "biometric privacy"],
+      "responses": ["Your privacy is our priority. Facial recognition feature vectors are stored securely, encrypted, and used strictly for customer identification with explicit consent."]
+    }
+  ]
+}
