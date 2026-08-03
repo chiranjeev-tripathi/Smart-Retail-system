@@ -24,7 +24,7 @@ jobs:
         python -m pip install --upgrade pip
         pip install -r requirements.txt
         
-   - name: Run Pytest test suite
+    - name: Run Pytest test suite
      env:
       PYTHONPATH: .
      run: pytest tests/test_endpoints.py -v
